@@ -1,5 +1,5 @@
 # 21CMA data (2013-07-30) calibration with the 21CMAcali pipeline
-we go through a standard calibration with aoflagger, CASA, and wsclean
+we go through a standard calibration with aoflagger, CASA, and wsclean;
 then follow the KillMS+DDFacet example 
 https://github.com/cyriltasse/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intrinsic-flux-image-with-DDF-kMS
 
@@ -16,8 +16,9 @@ zoom in
 so we have apparent flux and intrinsic flux images
 
 Full image
-upper  left: DI app; upper  right: DI int
-bottom left: DD app; bottom right: DD int
+upper  left: DI app; upper  right: DI int;
+
+bottom left: DD app; bottom right: DD int.
 ![ds9](https://github.com/astroJyWang/21CMAcali/assets/29279462/ac00b435-113f-49e0-be2b-240613a687c5)
 
 DD images comparison
