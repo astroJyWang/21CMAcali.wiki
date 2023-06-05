@@ -22,4 +22,6 @@ upper  left: DI app; upper  right: DI int
 bottom left: DD app; bottom right: DD int
 ![ds9](https://github.com/astroJyWang/21CMAcali/assets/29279462/ac00b435-113f-49e0-be2b-240613a687c5)
 
-
+### 2.2 5deg radius image
+left: DD app; right: DD int
+![ds9_5deg](https://github.com/astroJyWang/21CMAcali/assets/29279462/f5c2acff-cd49-4074-897a-e0e4b2174539)
