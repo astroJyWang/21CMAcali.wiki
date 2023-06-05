@@ -18,7 +18,8 @@ left: direction-independent (DI), right: direction-dependent (DD)
 so we have apparent flux and intrinsic flux images
 
 ### 2.1 Full image
+
  DI app | DI int
 -----------------
  DD app | DD int
-![ds9](https://github.com/astroJyWang/21CMAcali/assets/29279462/3c1c24ec-ddd5-43ba-8a3c-8d1796b1b6cd)
+
