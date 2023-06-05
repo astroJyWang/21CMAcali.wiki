@@ -8,13 +8,13 @@ https://github.com/cyriltasse/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intri
 
 ## 1. A temporary result  
 
-Full image
+### 1.1 Full image
 
 left: direction-independent (DI), right: direction-dependent (DD)
 
 ![ds9](https://user-images.githubusercontent.com/29279462/216894834-a2059107-b63e-4e10-b026-c85e4bcac86a.png)
 
-zoom in
+### 1.2 zoom in
 
 ![ds9_1](https://user-images.githubusercontent.com/29279462/216894881-b80b620c-a82c-4ab8-ae42-db7c97df003a.png)
 ![ds9_2](https://user-images.githubusercontent.com/29279462/216894897-24bcdd89-84b3-450e-b6ec-a53a9f01e05d.png)
@@ -23,7 +23,7 @@ zoom in
 
 so we have apparent flux and intrinsic flux images
 
-Full image
+### 2.1 Full image
 
 upper  left: DI app; upper  right: DI int;
 
@@ -31,13 +31,13 @@ bottom left: DD app; bottom right: DD int.
 
 ![ds9](https://github.com/astroJyWang/21CMAcali/assets/29279462/ac00b435-113f-49e0-be2b-240613a687c5)
 
-DD images comparison
+### 2.2 DD images comparison
 
 left: DD app; right: DD int
 
 ![ds9_5deg](https://github.com/astroJyWang/21CMAcali/assets/29279462/f5c2acff-cd49-4074-897a-e0e4b2174539)
 
-zoom in
+### 2.3 zoom in
 
 ![ds9_zoom_in1](https://github.com/astroJyWang/21CMAcali/assets/29279462/8f61ce6f-3d6f-4c73-a6da-fe9d2ca18524)
 
