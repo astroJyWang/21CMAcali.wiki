@@ -25,8 +25,7 @@ left: direction-independent (DI), right: direction-dependent (DD)
 
 21CMAbeam_6144_6400_bin64_xx_re.fits
 
-![beam](https://github.com/astroJyWang/21CMAcali/assets/29279462/953d23cd-303b-40b5-bdb6-36aa212b7ba4)
-
+![beam](https://github.com/astroJyWang/21CMAcali/assets/29279462/2c3e5b47-0a33-4a65-b810-aa10ea95d83a)
 
 ### 2.2 Full image
 
