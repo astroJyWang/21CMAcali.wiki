@@ -41,9 +41,9 @@ bottom left: DD app; bottom right: DD int.
 
 left: DD app; right: DD int
 
-
+![int2](https://github.com/astroJyWang/21CMAcali/assets/29279462/a673ac06-e84a-4758-8ad3-928308b3e386)
 
 ### 2.4 zoom in
 
-
-
+![int2_zoomin1](https://github.com/astroJyWang/21CMAcali/assets/29279462/693fad43-9664-4ecc-a591-63735e805fca)
+![int2_zoomin2](https://github.com/astroJyWang/21CMAcali/assets/29279462/9716968a-a49b-42f3-927f-cbeb69214af3)
