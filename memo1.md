@@ -35,8 +35,7 @@ upper  left: DI app; upper  right: DI int;
 
 bottom left: DD app; bottom right: DD int.
 
-![all4](https://github.com/astroJyWang/21CMAcali/assets/29279462/37144d73-5575-45fb-b3ef-54ec6373a41a)
-
+![all4](https://github.com/astroJyWang/21CMAcali/assets/29279462/135ccbe7-6b10-46a6-98b2-7060b19e68cd)
 
 ### 2.3 DD images comparison
 
