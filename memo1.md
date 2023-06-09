@@ -10,7 +10,7 @@ https://github.com/cyriltasse/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intri
 
 ### 1.1 how the sky is tesseled
 
-<img src="https://github.com/astroJyWang/21CMAcali/assets/29279462/453c724f-8051-4afb-ad89-7d263f9bb818" width=70% height=70%>
+<img src="https://github.com/astroJyWang/21CMAcali/assets/29279462/fd3c3de6-8deb-44e0-995e-cf233f6e6b75" width=70% height=70%>
 
 ### 1.2 beam model
 
