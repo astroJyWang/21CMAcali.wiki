@@ -20,6 +20,9 @@ left: direction-independent (DI), right: direction-dependent (DD)
 ![ds9_2](https://user-images.githubusercontent.com/29279462/216894897-24bcdd89-84b3-450e-b6ec-a53a9f01e05d.png)
 
 ## 2. Beam model added version
+### 2.1 how the sky is tesseled
+
+![reg](https://github.com/astroJyWang/21CMAcali/assets/29279462/e87fb555-b295-43df-b78e-f206bd8457f1)
 
 ### 2.1 beam model
 
