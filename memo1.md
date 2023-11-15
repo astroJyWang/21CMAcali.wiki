@@ -1,18 +1,21 @@
 # 21CMA data (2013-07-30) calibration with the 21CMAcali pipeline
 
-we go through a standard calibration with aoflagger, CASA, and wsclean;
+We go through a standard calibration with aoflagger, CASA, and wsclean;
 
-then follow the KillMS+DDFacet example 
+Then follow the KillMS+DDFacet example 
 
 https://github.com/cyriltasse/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intrinsic-flux-image-with-DDF-kMS
 
+If you can't open the above link, try this one
+
+https://github.com/saopicc/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intrinsic-flux-image-with-DDF-kMS
 ## 1. Temporary Result
 
-### 1.1 how the sky is tesseled
+### 1.1 How the sky is tesseled
 
 <img src="https://github.com/astroJyWang/21CMAcali/assets/29279462/fd3c3de6-8deb-44e0-995e-cf233f6e6b75" width=70% height=70%>
 
-### 1.2 beam model
+### 1.2 Beam model
 
 21CMAbeam_6144_6400_bin64_xx_re.fits
 
@@ -20,7 +23,7 @@ https://github.com/cyriltasse/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intri
 
 ### 1.3 Full image
 
-we have apparent flux and intrinsic flux images
+We have apparent flux and intrinsic flux images
 
 upper  left: DI app; upper  right: DI int;
 
