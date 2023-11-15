@@ -6,7 +6,7 @@ Then follow the KillMS+DDFacet example
 
 https://github.com/cyriltasse/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intrinsic-flux-image-with-DDF-kMS
 
-If you can't open the above link, try this one
+If you can't open the above link, try this similar one instead
 
 https://github.com/saopicc/DDFacet/wiki/Creating-a-MeerKAT-DD-corrected-intrinsic-flux-image-with-DDF-kMS
 ## 1. Temporary Result
