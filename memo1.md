@@ -1,5 +1,7 @@
 # 21CMA data (2013-07-30) calibration with the 21CMAcali pipeline
 
+![21CMAcali_pipe_en](https://github.com/astroJyWang/21CMAcali/assets/29279462/f234e525-1cd6-4f1d-b4f9-d147dead6e76)
+
 We go through a standard calibration with aoflagger, CASA, and wsclean;
 
 Then follow the KillMS+DDFacet example 
